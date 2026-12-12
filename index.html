@@ -108,7 +108,7 @@ function _objectSpread(r) { for (var t = 1; t < arguments.length; t++) { var o =
 function _defineProperty(r, t, o) { return (t = _toPropertyKey(t)) in r ? Object.defineProperty(r, t, { value: o, enumerable: !0, configurable: !0, writable: !0 }) : r[t] = o, r; }
 function _toPropertyKey(r) { var o = _toPrimitive(r, "string"); return "symbol" == typeof o ? o : o + ""; }
 function _toPrimitive(t, e) { if ("object" != typeof t || !t) return t; var r; if ("undefined" != typeof Symbol && void 0 !== (r = t[Symbol.toPrimitive])) { var i = r.call(t, e || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === e ? String : Number)(t); }
-{
+(function () {
   const cv = document.getElementById('c');
   let cx = cv.getContext('2d');
   const T = 16,
@@ -2865,7 +2865,7 @@ function _toPrimitive(t, e) { if ("object" != typeof t || !t) return t; var r; i
   function menu() {
     state = 'menu';
     load(Math.min(unlocked, NLV));
-    show('<span class="logo" role="img" aria-label="Logótipo: raposa">🦊</span><h1>Faísca</h1><p class="sub">A grande corrida · 50 níveis</p><p style="font-size:9px;opacity:.55;margin:-8px 0 8px">versão 6</p><p>Corre até à toca. Salta em cima de escaravelhos e sapos; foge dos ouriços. A cada 2 níveis há um chefe: salta-lhe em cima até ele cair.</p><p>Amora: cresces e aguentas um toque. Mirtilo: saltas mais alto. Morango: +1 vida.</p><p>Botão da nota musical: liga ou desliga a música.</p><p>Vidas: ' + lives + ' · Moedas: ' + coins + '</p>', [{
+    show('<span class="logo" role="img" aria-label="Logótipo: raposa">🦊</span><h1>Faísca</h1><p class="sub">A grande corrida · 50 níveis</p><p style="font-size:9px;opacity:.55;margin:-8px 0 8px">versão 7</p><p>Corre até à toca. Salta em cima de escaravelhos e sapos; foge dos ouriços. A cada 2 níveis há um chefe: salta-lhe em cima até ele cair.</p><p>Amora: cresces e aguentas um toque. Mirtilo: saltas mais alto. Morango: +1 vida.</p><p>Botão da nota musical: liga ou desliga a música.</p><p>Vidas: ' + lives + ' · Moedas: ' + coins + '</p>', [{
       t: unlocked > 1 ? 'Continuar · nível ' + unlocked : 'Jogar',
       fn: () => play(unlocked)
     }, {
@@ -3173,7 +3173,7 @@ function _toPrimitive(t, e) { if ("object" != typeof t || !t) return t; var r; i
     ov.hidden = false;
   }
   requestAnimationFrame(loop);
-}
+})();
 
 </script>
 </body>
